@@ -1,0 +1,214 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto','Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
+}
+
+:root{
+    --text-color-dark: #333;
+    --text-color-light: #f3f3f3;
+    --background-color: #f4f5c9;
+    --yellow-color: #e5e922;
+}
+
+body{
+    background-color: var(--background-color);
+    color: #333;
+    line-height: 1.6;
+}
+
+header{
+    color: var(--text-color-dark);
+    padding: 1rem 0;
+    text-align: center;
+}
+
+.container-box{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.nav-bar ul{
+    display: flex;
+    list-style: none;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.nav-bar ul li{
+    margin: 0 1rem;
+}
+
+.logo img{
+    width: 100px;
+    height: 100px;
+    filter: drop-shadow(2px 4px 6px var(--yellow-color));
+}
+
+.logo img:hover{
+    transform: scale(1.1);
+    transition: all 0.5s ease-in-out;
+    cursor: pointer;
+}
+
+.nav-bar ul li a{
+    text-decoration: none;
+    color: var(--text-color-dark);
+    font-weight: 500;
+    letter-spacing: 1px;
+    font-size: 1.1rem;
+    transition: all 0.3s ease-in-out;
+}
+
+.nav-bar a:hover{
+    display: inline-block;
+    color: var(--yellow-color);
+    transform: scale(1.1);
+}
+
+.nav-bar a:active{
+    color: var(--text-color-dark);
+    transform: scale(1);
+}
+
+.cta-button button{
+    background-color: var(--yellow-color);
+    color: var(--text-color-dark);
+    padding: 0.70rem 2.7rem;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 600;
+    box-shadow: 2px 4px 6px var(--background-color);
+    transition: all 0.3s ease-in-out;
+}
+
+.cta-button button:hover{
+    background-color: var(--text-color-dark);
+    color: var(--yellow-color);
+    transform: scale(1.1);
+    cursor: pointer;
+    box-shadow: 2px 4px 6px var(--yellow-color);
+}
+
+.cta-button button:active{
+    background-color: var(--yellow-color);
+    color: var(--text-color-dark);
+    transform: scale(1);
+    box-shadow: 2px 4px 6px var(--background-color);
+}
+
+/* Hero Section */
+#hero{
+    padding: 2rem 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100%;
+}
+
+.section-hero{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 90%;
+}
+
+.hero-section h1{
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: var(--text-color-dark);
+}
+
+.hero-section h1 em{
+    color: #acaf07;
+    font-style: normal;
+    font-weight: 800;
+}
+
+.hero-section p{
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+    letter-spacing: 1px;
+    color: var(--text-color-dark);
+}
+
+.hero-image img{
+    width: 750px;
+    height: 700px;
+    filter: drop-shadow(2px 4px 6px var(--yellow-color));
+    transition: all 0.5s ease-in-out;
+}
+
+.buttons-hero{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 20px;
+}
+
+.btn-item button{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.btn-item button img{
+    filter: invert(39%) sepia(83%) saturate(749%) hue-rotate(358deg) brightness(97%) contrast(89%);
+}
+
+.btn button{
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 600;
+    padding: .7rem 1.7rem;
+    border: none;
+    border-radius: 5px;
+    background-color: var(--text-color-dark);
+    color: var(--yellow-color);
+    box-shadow: 2px 4px 6px var(--yellow-color);
+    transition: all 0.3s ease-in-out;
+}
+
+.btn button:hover{
+    background-color: var(--yellow-color);
+    color: var(--text-color-dark);
+    transform: scale(1.1);
+    cursor: pointer;
+    box-shadow: 2px 4px 6px var(--background-color);
+}
+
+.btn-item button{
+    background-color: var(--yellow-color);
+    color: var(--text-color-dark);
+    padding: .7rem 1.7rem;
+    border: none;
+    border-radius: 5px;
+    box-shadow: 2px 4px 6px var(--background-color);
+    transition: all 0.3s ease-in-out;
+}
+
+.btn-item button:hover{
+    background-color: var(--text-color-dark);
+    color: var(--yellow-color);
+    transform: scale(1.1);
+    cursor: pointer;
+    box-shadow: 2px 4px 6px var(--yellow-color);
+}
+
+.btn button:active, .btn-item button:active{
+    background-color: var(--yellow-color);
+    color: var(--text-color-dark);
+    transform: scale(1);
+    box-shadow: 2px 4px 6px var(--background-color);
+}
+
+.buttons-hero a{
+    text-decoration: none;
+}
